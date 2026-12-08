@@ -30,6 +30,7 @@ fun computeAIIconByName(name: String): String? {
         PATTERN_AIHUBMIX.containsMatchIn(lowerName) -> "aihubmix-color.svg"
         PATTERN_NAAPI.containsMatchIn(lowerName) -> "naapi-color.svg"
         PATTERN_STA1N.containsMatchIn(lowerName) -> "sta1n.png"
+        PATTERN_XIAOLIHAI.containsMatchIn(lowerName) -> "xiaolihai.png"
         PATTERN_OLLAMA.containsMatchIn(lowerName) -> "ollama.svg"
         PATTERN_GITHUB.containsMatchIn(lowerName) -> "github.svg"
         PATTERN_CLOUDFLARE.containsMatchIn(lowerName) -> "cloudflare-color.svg"
@@ -81,7 +82,7 @@ private val PATTERN_ANTHROPIC = Regex("anthropic")
 private val PATTERN_CLAUDE = Regex("claude")
 private val PATTERN_DEEPSEEK = Regex("deepseek")
 private val PATTERN_GROK = Regex("grok")
-private val PATTERN_QWEN = Regex("qwen|qwq|qvq|\\bwanx?[\\d-]")
+private val PATTERN_QWEN = Regex("qwen|qwq|qvq|happywan|\\bwanx?[\\d-]")
 private val PATTERN_DOUBAO = Regex("doubao|豆包|火山")
 private val PATTERN_OPENROUTER = Regex("openrouter")
 private val PATTERN_ZHIPU = Regex("zhipu|智谱|glm")
@@ -96,6 +97,7 @@ private val PATTERN_SILLICON_CLOUD = Regex("silicon|硅基")
 private val PATTERN_AIHUBMIX = Regex("aihubmix")
 private val PATTERN_NAAPI = Regex("naapi|钠api|鈉api")
 private val PATTERN_STA1N = Regex("sta1n")
+private val PATTERN_XIAOLIHAI = Regex("小力孩|ygxnhzy")
 private val PATTERN_OLLAMA = Regex("ollama")
 private val PATTERN_GITHUB = Regex("github")
 private val PATTERN_CLOUDFLARE = Regex("cloudflare")

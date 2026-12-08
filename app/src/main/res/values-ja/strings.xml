@@ -1935,4 +1935,11 @@ mDNSアドレス: .localホスト名を使用し、IPを知らなくても同じ
   <string name="setting_display_page_chat_scroll_mode_desc">自分のメッセージを上部に固定するか、返信に合わせてスクロールします</string>
   <string name="setting_display_page_chat_scroll_mode_pin">自分のメッセージをピン留め</string>
   <string name="setting_display_page_chat_scroll_mode_follow">返信に追従</string>
+  <string name="setting_display_page_chain_of_thought_style_title">思考とツールステップのスタイル</string>
+  <string name="setting_display_page_chain_of_thought_style_card">カード</string>
+  <string name="setting_display_page_chain_of_thought_style_text">テキスト</string>
+  <string name="chain_of_thought_summary_tools">使用したツール: %1$d</string>
+  <string name="chain_of_thought_summary_steps">ステップ: %1$d</string>
+  <string name="setting_display_page_swipe_to_conversation_map_title">左スワイプで会話マップ</string>
+  <string name="setting_display_page_swipe_to_conversation_map_desc">チャットページを左にスワイプすると、会話マップが開きます。数式やコードのスクロール中に誤って開かないようにするには、オフにしてください</string>
 </resources>

@@ -77,22 +77,6 @@ val RECOMMENDED_PROVIDERS: List<ProviderSetting> = listOf(
         },
     ),
     ProviderSetting.OpenAI(
-        id = Uuid.parse("aecf04fd-cb5c-4582-aed2-e8bf393923fd"),
-        name = "随想AI网关",
-        baseUrl = "https://sui-xiang.com/v1",
-        apiKey = "",
-        enabled = true,
-        description = {
-            FullDescription(
-                text = "可靠高效的 API 中继服务，提供 Claude、Codex、Gemini 等中继服务。注重隐私·无数据倒卖·无模型掺水，充值额度 1:1，按量付费。多线路冗余、跨区域容灾、自动故障切换，长链路 SSE 不中断。",
-                DescriptionLink(prefix = "官网：", text = "https://sui-xiang.com", url = "https://sui-xiang.com"),
-            )
-        },
-        shortDescription = {
-            ShortDescription("Claude、Codex、Gemini 中继，充值 1:1，按量付费")
-        },
-    ),
-    ProviderSetting.OpenAI(
         id = Uuid.parse("afbc54ad-807e-4455-9594-7d7a546356ad"),
         name = "MaruCode",
         baseUrl = "https://api.muteki.site/v1",
@@ -112,6 +96,22 @@ val RECOMMENDED_PROVIDERS: List<ProviderSetting> = listOf(
             ShortDescription("自营号池，Codex 0.25x、CC 1.5x，汇率 1:1")
         },
         useResponseApi = true,
+    ),
+    ProviderSetting.OpenAI(
+        id = Uuid.parse("66b91691-6ea3-43d5-9cbf-256adf719206"),
+        name = "小力孩文游AI",
+        baseUrl = "https://wen.ygxnhzy.cn/v1",
+        apiKey = "",
+        enabled = true,
+        description = {
+            FullDescription(
+                text = "主打 DeepSeek 系列（v3.2 满血版；v4pro、4.1、1017 全天谷价），为角色扮演与长剧情打造",
+                DescriptionLink(prefix = "官网：", text = "https://wen.ygxnhzy.cn", url = "https://wen.ygxnhzy.cn"),
+            )
+        },
+        shortDescription = {
+            ShortDescription("主打 DeepSeek 系列，为角色扮演与长剧情打造")
+        },
     ),
 )
 
