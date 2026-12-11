@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "upstream_sha": "c900684ca3e5df1326f8bf2006c6d882a51f65d8",
+  "upstream_sha": "ef18caf8184f95c07b00e236a4f2dc374ec1b007",
   "overlay_sha256": "cea5bb9afa886f15aa45da76ca500331375dcb00faea3ab578e4b7cdb83edeb9",
   "release_workflows_omitted": false,
   "build_overlay_sha256": "798f1c2e37f7f484d23f935f59b3be1126d145a92f46eed509073738c4264cc8",
-  "control_sha": "172366fb64a87914fa6a9add51d4963b12fa3a71",
-  "checked_at": "2026-12-11T00:12:14.895178+00:00"
+  "control_sha": "f5c88a0c31d3f421017a0a223d110e05b0a0e655",
+  "checked_at": "2026-12-11T16:25:26.440409+00:00"
 }
