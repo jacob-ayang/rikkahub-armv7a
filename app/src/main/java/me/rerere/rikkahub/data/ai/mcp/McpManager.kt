@@ -103,6 +103,14 @@ class McpManager(
             }
     }
 
+    fun getAvailableSkills(assistant: Assistant): List<McpSkillRef> =
+        settingsStore.settingsFlow.value.mcpServers
+            .filter { it.commonOptions.enable && it.id in assistant.mcpServers }
+            .flatMap { it.availableSkills() }
+
+    suspend fun readSkill(skill: McpSkillRef, path: String?): String =
+        sessionRegistry.readSkill(skill.serverId, skill.uri, path)
+
     suspend fun callTool(serverId: Uuid, toolName: String, args: JsonObject): List<UIMessagePart> {
         val result = try {
             sessionRegistry.callTool(serverId, toolName, args)
@@ -134,9 +142,12 @@ class McpManager(
         oauthCoordinator.cancelAuthorization(config.id)
     }
 
-    suspend fun clearAuthorization(config: McpServerConfig) {
-        val freshConfig = oauthCoordinator.clearAuthorization(config)
-        sessionRegistry.addClient(freshConfig)
+    /** 删除本机保存的授权信息并重新连接；放在 appScope 里，离开页面也能执行完。 */
+    fun clearAuthorization(config: McpServerConfig) {
+        appScope.launch {
+            val freshConfig = oauthCoordinator.clearAuthorization(config)
+            sessionRegistry.addClient(freshConfig)
+        }
     }
 
     private suspend fun convertImageContentToFilePart(image: ImageContent): UIMessagePart.Image {
