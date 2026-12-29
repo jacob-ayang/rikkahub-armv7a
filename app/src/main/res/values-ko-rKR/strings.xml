@@ -2025,7 +2025,7 @@ mDNS 주소: .local 호스트네임을 사용하며, IP를 몰라도 같은 네�
   <string name="workspace_sandbox_auto_pause_on_desc">파일은 보관되며 다음 사용 시 샌드박스가 재개됩니다. 일부 제공자는 일시중지 중 저장 공간에 대해 요금을 청구합니다</string>
   <string name="workspace_sandbox_auto_pause_off_desc">유휴 상태가 되면 샌드박스와 모든 파일이 삭제됩니다</string>
   <string name="workspace_sandbox_status">상태</string>
-  <string name="workspace_sandbox_status_none">아직 생성되지 않았습니다. AI가 처음 사용할 때 생성됩니다</string>
+  <string name="workspace_sandbox_status_none">아직 생성되지 않았습니다. 처음 사용할 때 생성됩니다</string>
   <string name="workspace_sandbox_status_running">실행 중, 요금 청구 중</string>
   <string name="workspace_page_type_sandbox">클라우드 샌드박스</string>
   <string name="workspace_page_type_sandbox_desc">요청 시 생성되고 제공업체에서 요금을 청구하는 격리된 클라우드 머신에서 실행됩니다</string>
@@ -2051,4 +2051,20 @@ mDNS 주소: .local 호스트네임을 사용하며, IP를 몰라도 같은 네�
   <string name="setting_provider_page_category_aggregator">애그리게이터</string>
   <string name="setting_provider_page_category_third_party">타사</string>
   <string name="setting_provider_page_category_custom">사용자 지정</string>
+  <string name="setting_model_page_enable_tool_auto_approval">도구 자동 승인</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">승인이 필요한 도구 호출을 빠른 모델이 검토합니다. 안전한 호출은 바로 실행되고 나머지는 직접 확인합니다</string>
+  <string name="chat_page_auto_approval_reviewing">도구 호출 검토 중…</string>
+  <string name="error_title_auto_approval">자동 승인 실패</string>
+  <string name="error_auto_approval_timeout">빠른 모델의 도구 호출 검토 시간이 초과되었습니다</string>
+  <string name="stats_page_source_tool_approval">도구 승인</string>
+  <string name="chat_message_tool_auto_approved">빠른 모델이 자동 승인함</string>
+  <string name="chat_message_tool_review_reason">자동 검토: %1$s</string>
+  <string name="auto_approval_arguments_too_long">인수가 너무 길어 자동으로 검토할 수 없습니다</string>
+  <string name="chat_page_fork_from_checkpoint">마지막 압축에서 시작</string>
+  <string name="chat_page_fork_from_checkpoint_desc">최신 요약과 그 이후 메시지만 포함</string>
+  <string name="chat_page_fork_full">전체 대화</string>
+  <string name="chat_page_fork_full_desc">압축 이전의 메시지 포함, 모델에는 전송되지 않음</string>
+  <string name="chat_message_quote">인용</string>
+  <string name="chat_input_remove_quote">인용 제거</string>
+  <string name="chat_message_quote_paragraph">문단 인용</string>
 </resources>

@@ -2019,7 +2019,7 @@
   <string name="workspace_sandbox_auto_pause_on_desc">يتم الاحتفاظ بالملفات وتستأنف البيئة المعزولة عند الاستخدام التالي. يفرض بعض المزوّدين رسومًا على التخزين أثناء الإيقاف المؤقت</string>
   <string name="workspace_sandbox_auto_pause_off_desc">يتم حذف البيئة المعزولة عند الخمول، مع جميع ملفاتها</string>
   <string name="workspace_sandbox_status">الحالة</string>
-  <string name="workspace_sandbox_status_none">لم يتم إنشاؤها بعد. يتم إنشاؤها عندما يستخدمها الذكاء الاصطناعي لأول مرة</string>
+  <string name="workspace_sandbox_status_none">لم يتم إنشاؤها بعد. يتم إنشاؤها عند استخدامها لأول مرة</string>
   <string name="workspace_sandbox_status_running">قيد التشغيل، يتم احتساب الرسوم</string>
   <string name="workspace_sandbox_status_paused">متوقفة مؤقتًا. تُستأنف عند الاستخدام التالي</string>
   <string name="workspace_sandbox_status_lost">لم تعد موجودة. تُنشأ بيئة جديدة عند الاستخدام التالي</string>
@@ -2049,4 +2049,20 @@
   <string name="setting_provider_page_category_aggregator">مجمّع</string>
   <string name="setting_provider_page_category_third_party">طرف ثالث</string>
   <string name="setting_provider_page_category_custom">مخصص</string>
+  <string name="setting_model_page_enable_tool_auto_approval">الموافقة التلقائية على الأدوات</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">يراجع النموذج السريع استدعاءات الأدوات التي تحتاج إلى موافقة. تُنفَّذ الاستدعاءات الآمنة فورًا، وتؤكد أنت الباقي</string>
+  <string name="chat_page_auto_approval_reviewing">جارٍ مراجعة استدعاءات الأدوات…</string>
+  <string name="error_title_auto_approval">فشلت الموافقة التلقائية</string>
+  <string name="error_auto_approval_timeout">استغرق النموذج السريع وقتًا طويلًا في مراجعة استدعاءات الأدوات</string>
+  <string name="stats_page_source_tool_approval">الموافقة على الأدوات</string>
+  <string name="chat_message_tool_auto_approved">تمت الموافقة تلقائيًا بواسطة النموذج السريع</string>
+  <string name="chat_message_tool_review_reason">مراجعة تلقائية: %1$s</string>
+  <string name="auto_approval_arguments_too_long">الوسيطات طويلة جدًا بحيث لا يمكن مراجعتها تلقائيًا</string>
+  <string name="chat_page_fork_from_checkpoint">ابدأ من آخر ضغط</string>
+  <string name="chat_page_fork_from_checkpoint_desc">تضمين أحدث ملخص والرسائل التي تليه فقط</string>
+  <string name="chat_page_fork_full">المحادثة الكاملة</string>
+  <string name="chat_page_fork_full_desc">تضمين الرسائل التي سبقت الضغط؛ لا تُرسل إلى النموذج</string>
+  <string name="chat_message_quote">اقتباس</string>
+  <string name="chat_input_remove_quote">إزالة الاقتباس</string>
+  <string name="chat_message_quote_paragraph">اقتباس فقرة</string>
 </resources>
