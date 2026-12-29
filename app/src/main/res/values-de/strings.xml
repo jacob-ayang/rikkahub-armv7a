@@ -2009,7 +2009,7 @@
   <string name="workspace_sandbox_auto_pause_on_desc">Dateien bleiben erhalten und die Sandbox wird bei der nächsten Nutzung fortgesetzt. Manche Anbieter berechnen Speicherplatz, während sie pausiert ist</string>
   <string name="workspace_sandbox_auto_pause_off_desc">Die Sandbox wird bei Inaktivität gelöscht, zusammen mit allen ihren Dateien</string>
   <string name="workspace_sandbox_status">Status</string>
-  <string name="workspace_sandbox_status_none">Noch nicht erstellt. Sie wird erstellt, sobald die KI sie zum ersten Mal verwendet</string>
+  <string name="workspace_sandbox_status_none">Noch nicht erstellt. Sie wird bei der ersten Verwendung erstellt</string>
   <string name="workspace_sandbox_status_running">Läuft, wird abgerechnet</string>
   <string name="workspace_sandbox_status_paused">Pausiert. Wird bei der nächsten Nutzung fortgesetzt</string>
   <string name="workspace_sandbox_status_lost">Existiert nicht mehr. Bei der nächsten Nutzung wird eine neue erstellt</string>
@@ -2049,4 +2049,20 @@
   <string name="setting_provider_page_category_aggregator">Aggregator</string>
   <string name="setting_provider_page_category_third_party">Drittanbieter</string>
   <string name="setting_provider_page_category_custom">Benutzerdefiniert</string>
+  <string name="setting_model_page_enable_tool_auto_approval">Tools automatisch genehmigen</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">Das schnelle Modell prüft Tool-Aufrufe, die eine Genehmigung brauchen. Sichere werden sofort ausgeführt, den Rest bestätigst du</string>
+  <string name="chat_page_auto_approval_reviewing">Tool-Aufrufe werden geprüft…</string>
+  <string name="error_title_auto_approval">Automatische Genehmigung fehlgeschlagen</string>
+  <string name="error_auto_approval_timeout">Das schnelle Modell hat zu lange für die Prüfung der Tool-Aufrufe gebraucht</string>
+  <string name="stats_page_source_tool_approval">Tool-Genehmigung</string>
+  <string name="chat_message_tool_auto_approved">Vom schnellen Modell automatisch genehmigt</string>
+  <string name="chat_message_tool_review_reason">Automatische Prüfung: %1$s</string>
+  <string name="auto_approval_arguments_too_long">Die Argumente sind zu lang für eine automatische Prüfung</string>
+  <string name="chat_page_fork_from_checkpoint">Von der letzten Komprimierung starten</string>
+  <string name="chat_page_fork_from_checkpoint_desc">Nur die letzte Zusammenfassung und die darauffolgenden Nachrichten einbeziehen</string>
+  <string name="chat_page_fork_full">Gesamte Unterhaltung</string>
+  <string name="chat_page_fork_full_desc">Nachrichten von vor der Komprimierung einschließen; sie werden nicht an das Modell gesendet</string>
+  <string name="chat_message_quote">Zitieren</string>
+  <string name="chat_input_remove_quote">Zitat entfernen</string>
+  <string name="chat_message_quote_paragraph">Absatz zitieren</string>
 </resources>

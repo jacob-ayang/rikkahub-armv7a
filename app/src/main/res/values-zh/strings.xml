@@ -2019,7 +2019,7 @@ mDNS 地址：使用 .local 主机名，同一网络中的其他设备可通过�
   <string name="workspace_sandbox_auto_pause_on_desc">保留文件，下次使用时自动恢复。部分服务商在暂停期间会收取存储费用</string>
   <string name="workspace_sandbox_auto_pause_off_desc">闲置后直接删除沙箱，其中的文件全部丢失</string>
   <string name="workspace_sandbox_status">状态</string>
-  <string name="workspace_sandbox_status_none">尚未创建，AI 首次使用时自动创建</string>
+  <string name="workspace_sandbox_status_none">尚未创建，首次使用时自动创建</string>
   <string name="workspace_sandbox_status_running">运行中，正在计费</string>
   <string name="workspace_sandbox_status_paused">已暂停，下次使用时自动恢复</string>
   <string name="workspace_sandbox_status_lost">已不存在，下次使用时重新创建</string>
@@ -2053,4 +2053,23 @@ mDNS 地址：使用 .local 主机名，同一网络中的其他设备可通过�
   <string name="setting_provider_page_category_aggregator">聚合</string>
   <string name="setting_provider_page_category_third_party">第三方</string>
   <string name="setting_provider_page_category_custom">自定义</string>
+  <string name="chat_page_auto_approval_reviewing">正在审核工具调用…</string>
+  <string name="error_title_auto_approval">自动审批失败</string>
+  <string name="error_auto_approval_timeout">快速模型审核工具调用超时</string>
+  <string name="stats_page_source_tool_approval">工具审批</string>
+  <string name="chat_message_tool_auto_approved">由快速模型自动放行</string>
+  <string name="chat_message_tool_review_reason">自动审核：%1$s</string>
+  <string name="auto_approval_arguments_too_long">参数太长，无法自动审核</string>
+  <string name="setting_model_page_enable_tool_auto_approval">自动审批工具</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">由快速模型审核需要审批的工具调用，安全的直接执行，其余仍由你确认</string>
+  <string name="chat_page_fork_from_checkpoint">从上次压缩处开始</string>
+  <string name="chat_page_fork_from_checkpoint_desc">只带最近一次压缩的摘要和之后的消息</string>
+  <string name="chat_page_fork_full">完整对话</string>
+  <string name="chat_page_fork_full_desc">包括压缩之前的消息，它们不会发送给模型</string>
+  <string name="chat_message_quote">引用</string>
+  <string name="chat_input_remove_quote">移除引用</string>
+  <string name="chat_message_quote_paragraph">引用整段</string>
+  <string name="chat_message_link_opening">正在打开文件…</string>
+  <string name="chat_message_link_open_failed">无法打开链接：%1$s</string>
+  <string name="chat_message_link_no_workspace">当前会话没有绑定工作区，无法打开该文件</string>
 </resources>

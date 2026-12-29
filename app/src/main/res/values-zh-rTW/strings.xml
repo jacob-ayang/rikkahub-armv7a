@@ -2013,7 +2013,7 @@
   <string name="workspace_sandbox_auto_pause_on_desc">檔案會保留，沙盒將於下次使用時恢復。部分供應商會在暫停期間收取儲存費用</string>
   <string name="workspace_sandbox_auto_pause_off_desc">閒置時沙盒會連同所有檔案一併刪除</string>
   <string name="workspace_sandbox_status">狀態</string>
-  <string name="workspace_sandbox_status_none">尚未建立。AI 首次使用時才會建立</string>
+  <string name="workspace_sandbox_status_none">尚未建立。首次使用時才會建立</string>
   <string name="workspace_sandbox_status_running">執行中，計費中</string>
   <string name="workspace_sandbox_status_paused">已暫停。下次使用時會自動恢復</string>
   <string name="workspace_sandbox_status_lost">已不存在。下次使用時會建立新的沙盒</string>
@@ -2049,4 +2049,20 @@
   <string name="setting_provider_page_category_aggregator">聚合</string>
   <string name="setting_provider_page_category_third_party">第三方</string>
   <string name="setting_provider_page_category_custom">自訂</string>
+  <string name="setting_model_page_enable_tool_auto_approval">自動核准工具</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">由快速模型審核需要核准的工具呼叫，安全的直接執行，其餘仍由你確認</string>
+  <string name="chat_page_auto_approval_reviewing">正在審核工具呼叫…</string>
+  <string name="error_title_auto_approval">自動核准失敗</string>
+  <string name="error_auto_approval_timeout">快速模型審核工具呼叫逾時</string>
+  <string name="stats_page_source_tool_approval">工具核准</string>
+  <string name="chat_message_tool_auto_approved">由快速模型自動核准</string>
+  <string name="chat_message_tool_review_reason">自動審核：%1$s</string>
+  <string name="auto_approval_arguments_too_long">參數太長，無法自動審核</string>
+  <string name="chat_page_fork_from_checkpoint">從上次壓縮處開始</string>
+  <string name="chat_page_fork_from_checkpoint_desc">僅包含最新的摘要及其後的訊息</string>
+  <string name="chat_page_fork_full">完整對話</string>
+  <string name="chat_page_fork_full_desc">包含壓縮前的訊息；這些訊息不會傳送給模型</string>
+  <string name="chat_message_quote">引用</string>
+  <string name="chat_input_remove_quote">移除引用</string>
+  <string name="chat_message_quote_paragraph">引用段落</string>
 </resources>

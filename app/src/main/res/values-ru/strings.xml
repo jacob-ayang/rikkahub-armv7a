@@ -2011,7 +2011,7 @@
   <string name="workspace_sandbox_auto_pause_on_desc">Файлы сохраняются, а песочница возобновляет работу при следующем использовании. Некоторые провайдеры взимают плату за хранение в режиме паузы</string>
   <string name="workspace_sandbox_auto_pause_off_desc">Песочница удаляется при простое вместе со всеми файлами</string>
   <string name="workspace_sandbox_status">Статус</string>
-  <string name="workspace_sandbox_status_none">Еще не создана. Она создается, когда ИИ впервые ее использует</string>
+  <string name="workspace_sandbox_status_none">Еще не создана. Она создается при первом использовании</string>
   <string name="workspace_sandbox_status_running">Работает, тарифицируется</string>
   <string name="workspace_sandbox_delete_anyway">Всё равно удалить</string>
   <string name="workspace_sandbox_not_found">Рабочая область не существует или не является облачной песочницей</string>
@@ -2051,4 +2051,20 @@
   <string name="setting_provider_page_category_aggregator">Агрегаторы</string>
   <string name="setting_provider_page_category_third_party">Сторонние</string>
   <string name="setting_provider_page_category_custom">Пользовательские</string>
+  <string name="setting_model_page_enable_tool_auto_approval">Автоматически одобрять инструменты</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">Быстрая модель проверяет вызовы инструментов, требующие одобрения. Безопасные выполняются сразу, остальные подтверждаете вы</string>
+  <string name="chat_page_auto_approval_reviewing">Проверка вызовов инструментов…</string>
+  <string name="error_title_auto_approval">Сбой автоматического одобрения</string>
+  <string name="error_auto_approval_timeout">Быстрая модель слишком долго проверяла вызовы инструментов</string>
+  <string name="stats_page_source_tool_approval">Одобрение инструментов</string>
+  <string name="chat_message_tool_auto_approved">Автоматически одобрено быстрой моделью</string>
+  <string name="chat_message_tool_review_reason">Автопроверка: %1$s</string>
+  <string name="auto_approval_arguments_too_long">Аргументы слишком длинные для автоматической проверки</string>
+  <string name="chat_page_fork_from_checkpoint">Начать с последнего сжатия</string>
+  <string name="chat_page_fork_from_checkpoint_desc">Включить только последнюю сводку и сообщения после неё</string>
+  <string name="chat_page_fork_full">Полная беседа</string>
+  <string name="chat_page_fork_full_desc">Включить сообщения до сжатия; они не отправляются модели</string>
+  <string name="chat_message_quote">Цитировать</string>
+  <string name="chat_input_remove_quote">Убрать цитату</string>
+  <string name="chat_message_quote_paragraph">Цитировать абзац</string>
 </resources>

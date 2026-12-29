@@ -2017,7 +2017,7 @@
   <string name="workspace_sandbox_auto_pause_on_desc">Files are kept and the sandbox resumes on next use. Some providers charge for storage while paused</string>
   <string name="workspace_sandbox_auto_pause_off_desc">The sandbox is deleted when idle, together with all its files</string>
   <string name="workspace_sandbox_status">Status</string>
-  <string name="workspace_sandbox_status_none">Not created yet. It is created when the AI first uses it</string>
+  <string name="workspace_sandbox_status_none">Not created yet. It is created on first use</string>
   <string name="workspace_sandbox_status_running">Running, being billed</string>
   <string name="workspace_sandbox_status_paused">Paused. It resumes on next use</string>
   <string name="workspace_sandbox_status_lost">No longer exists. A new one is created on next use</string>
@@ -2051,4 +2051,23 @@
   <string name="setting_provider_page_category_aggregator">Aggregator</string>
   <string name="setting_provider_page_category_third_party">Third-party</string>
   <string name="setting_provider_page_category_custom">Custom</string>
+  <string name="chat_page_auto_approval_reviewing">Reviewing tool calls…</string>
+  <string name="error_title_auto_approval">Auto-approval failed</string>
+  <string name="error_auto_approval_timeout">The fast model took too long to review the tool calls</string>
+  <string name="stats_page_source_tool_approval">Tool approval</string>
+  <string name="chat_message_tool_auto_approved">Auto-approved by the fast model</string>
+  <string name="chat_message_tool_review_reason">Auto-review: %1$s</string>
+  <string name="auto_approval_arguments_too_long">The arguments are too long to review automatically</string>
+  <string name="setting_model_page_enable_tool_auto_approval">Auto-approve tools</string>
+  <string name="setting_model_page_enable_tool_auto_approval_desc">The fast model reviews tool calls that need approval. Safe ones run right away; you confirm the rest</string>
+  <string name="chat_page_fork_from_checkpoint">Start from the last compression</string>
+  <string name="chat_page_fork_from_checkpoint_desc">Only include the latest summary and the messages after it</string>
+  <string name="chat_page_fork_full">Full conversation</string>
+  <string name="chat_page_fork_full_desc">Include messages from before the compression; they are not sent to the model</string>
+  <string name="chat_message_quote">Quote</string>
+  <string name="chat_input_remove_quote">Remove quote</string>
+  <string name="chat_message_quote_paragraph">Quote paragraph</string>
+  <string name="chat_message_link_opening">Opening file…</string>
+  <string name="chat_message_link_open_failed">Couldn’t open link: %1$s</string>
+  <string name="chat_message_link_no_workspace">This conversation has no workspace, so the file cannot be opened</string>
 </resources>
