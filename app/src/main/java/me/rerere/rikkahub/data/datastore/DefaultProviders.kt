@@ -81,6 +81,34 @@ val DEFAULT_PROVIDERS = listOf(
         builtIn = true
     ),
     ProviderSetting.OpenAI(
+        id = Uuid.parse("e7277f61-a8e2-47ae-9591-4cd4872754e4"),
+        name = "新希望",
+        baseUrl = "https://www.xinxiwang.org/v1",
+        apiKey = "",
+        enabled = true,
+        builtIn = true,
+        description = {
+            Text(
+                text = buildAnnotatedString {
+                    append("专注于 AI 角色扮演与沉浸式剧情互动的多模型平台，汇聚 Gemini、Claude、DeepSeek 等热门模型。无论是细腻的情感描写、温馨的日常陪伴，还是跌宕起伏的长篇剧情，都能找到适合自己的模型。")
+                    appendLine()
+                    append("众多模型支持按次计费，价格亲民，费用透明，长聊也能轻松掌控预算。")
+                    appendLine()
+                    append("新用户注册即送免费试吃额度，先体验，再决定！")
+                    appendLine()
+                    withLink(LinkAnnotation.Url("https://www.xinxiwang.org/tenfs")) {
+                        withStyle(SpanStyle(MaterialTheme.colorScheme.primary)) {
+                            append("➡️领取免费试吃")
+                        }
+                    }
+                }
+            )
+        },
+        shortDescription = {
+            Text("强烈推荐 专为沉浸式角色扮演打造，注册免费试吃！")
+        },
+    ),
+    ProviderSetting.OpenAI(
         id = Uuid.parse("2a05506f-3a59-450a-a493-33a82bc85a81"),
         name = "APIMart",
         baseUrl = "https://api.apimart.ai/v1",
@@ -91,7 +119,7 @@ val DEFAULT_PROVIDERS = listOf(
             Text(
                 text = buildAnnotatedString {
                     append(
-                        "APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费。"
+                        "APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.0085/张，1 美元可出图 115+ 张。Nano Banana 2 低至 $0.012/张，1 美元可出图 80+ 张，出图速度快且长期稳定。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费。"
                     )
                     appendLine()
                     withLink(LinkAnnotation.Url("https://go.apimart.ai/gh-rikkahub")) {
@@ -103,7 +131,7 @@ val DEFAULT_PROVIDERS = listOf(
             )
         },
         shortDescription = {
-            Text("AI 图片/视频生成，GPT-Image-2 低至 $0.006/张")
+            Text("AI 图片/视频生成，GPT-Image-2 低至 $0.0085/张")
         },
     ),
     ProviderSetting.OpenAI(

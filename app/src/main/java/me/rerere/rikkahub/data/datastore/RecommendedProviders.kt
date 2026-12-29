@@ -61,6 +61,24 @@ val RECOMMENDED_PROVIDERS: List<ProviderSetting> = listOf(
         },
     ),
     ProviderSetting.OpenAI(
+        id = Uuid.parse("e7277f61-a8e2-47ae-9591-4cd4872754e4"),
+        name = "新希望",
+        baseUrl = "https://www.xinxiwang.org/v1",
+        apiKey = "",
+        enabled = true,
+        description = {
+            FullDescription(
+                text = "专注于 AI 角色扮演与沉浸式剧情互动的多模型平台，汇聚 Gemini、Claude、DeepSeek 等热门模型。无论是细腻的情感描写、温馨的日常陪伴，还是跌宕起伏的长篇剧情，都能找到适合自己的模型。\n" +
+                    "众多模型支持按次计费，价格亲民，费用透明，长聊也能轻松掌控预算。\n" +
+                    "新用户注册即送免费试吃额度，先体验，再决定！",
+                DescriptionLink(text = "➡️领取免费试吃", url = "https://www.xinxiwang.org/tenfs"),
+            )
+        },
+        shortDescription = {
+            ShortDescription("强烈推荐 专为沉浸式角色扮演打造，注册免费试吃！")
+        },
+    ),
+    ProviderSetting.OpenAI(
         id = Uuid.parse("2a05506f-3a59-450a-a493-33a82bc85a81"),
         name = "APIMart",
         baseUrl = "https://api.apimart.ai/v1",
@@ -68,12 +86,12 @@ val RECOMMENDED_PROVIDERS: List<ProviderSetting> = listOf(
         enabled = true,
         description = {
             FullDescription(
-                text = "APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费。",
+                text = "APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.0085/张，1 美元可出图 115+ 张。Nano Banana 2 低至 $0.012/张，1 美元可出图 80+ 张，出图速度快且长期稳定。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费。",
                 DescriptionLink(text = "通过此注册链接注册即可开用", url = "https://go.apimart.ai/gh-rikkahub"),
             )
         },
         shortDescription = {
-            ShortDescription("AI 图片/视频生成，GPT-Image-2 低至 $0.006/张")
+            ShortDescription("AI 图片/视频生成，GPT-Image-2 低至 $0.0085/张")
         },
     ),
     ProviderSetting.OpenAI(
